@@ -1,25 +1,25 @@
 {
-  "updated": "2026-11-23T14:28:46Z",
+  "updated": "2026-11-30T15:14:09Z",
   "checks": {
     "observatory": {
       "passed": true,
-      "checked": "2026-11-23T14:28:46Z",
+      "checked": "2026-11-30T15:14:09Z",
       "detail": "A+ (145/100)",
-      "last_passed": "2026-11-23T14:28:46Z",
+      "last_passed": "2026-11-30T15:14:09Z",
       "last_detail": "A+ (145/100)"
     },
     "tls": {
       "passed": true,
-      "checked": "2026-11-23T14:28:46Z",
+      "checked": "2026-11-30T15:14:09Z",
       "detail": "A+",
-      "last_passed": "2026-11-23T14:28:46Z",
+      "last_passed": "2026-11-30T15:14:09Z",
       "last_detail": "A+"
     },
     "security_txt": {
       "passed": true,
-      "checked": "2026-11-23T14:28:46Z",
+      "checked": "2026-11-30T15:14:09Z",
       "detail": "",
-      "last_passed": "2026-11-23T14:28:46Z",
+      "last_passed": "2026-11-30T15:14:09Z",
       "last_detail": ""
     }
   }
