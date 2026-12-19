@@ -1,0 +1,77 @@
+{
+ "checked_at": "2026-12-19T13:34:12Z",
+ "components": {
+  "account": {
+   "checks": {
+    "health": {
+     "code": 200,
+     "ms": 187,
+     "status": "up"
+    }
+   },
+   "ms": 187,
+   "status": "up"
+  },
+  "console": {
+   "checks": {
+    "health": {
+     "code": 200,
+     "ms": 273,
+     "status": "up"
+    }
+   },
+   "ms": 273,
+   "status": "up"
+  },
+  "coord": {
+   "checks": {
+    "meta": {
+     "code": 200,
+     "ms": 189,
+     "status": "up"
+    }
+   },
+   "ms": 189,
+   "status": "up"
+  },
+  "relay-eu1": {
+   "checks": {
+    "healthz": {
+     "code": 200,
+     "ms": 363,
+     "status": "up"
+    }
+   },
+   "ms": 363,
+   "status": "up"
+  },
+  "relay-eu2": {
+   "checks": {
+    "healthz": {
+     "code": 200,
+     "ms": 385,
+     "status": "up"
+    }
+   },
+   "ms": 385,
+   "status": "up"
+  },
+  "website": {
+   "checks": {
+    "apex": {
+     "code": 301,
+     "ms": 135,
+     "status": "up"
+    },
+    "www": {
+     "code": 200,
+     "ms": 214,
+     "status": "up"
+    }
+   },
+   "ms": 214,
+   "status": "up"
+  }
+ },
+ "status": "up"
+}
